@@ -1,2 +1,3 @@
-# hypotheses
-Mapping the value landscape of LLM hypotheses
+# Hypotheses Generation Project
+
+Mapping the value landscape of LLM hypotheses.
